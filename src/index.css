@@ -1,0 +1,152 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+  background: #f2f4f8;
+  font-family: Arial, sans-serif;
+}
+
+
+.app { 
+  width: 90%;
+  max-width: 1000px;
+  height: 90%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+
+  display: grid;
+  grid-template-rows: 50px auto 30px;
+}
+
+
+.header {
+  background: linear-gradient(90deg, purple, blue);
+  color: white;
+  line-height: 50px;
+  font-size: 14pt;
+  font-weight: bold;
+  padding-left: 15px;
+}
+
+
+.footer {
+  background: linear-gradient(90deg, purple, blue);
+  color: white;
+  text-align: center;
+  line-height: 30px;
+  font-size: 12pt;
+}
+
+/* ===== CONTENT SECTION ===== */
+.section {
+  padding: 10px;
+  overflow: auto;
+}
+
+/* ===== TABLE STYLING ===== */
+.section table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.section table thead {
+  background: dodgerblue;
+  color: white;
+}
+
+.section table thead tr,
+.section table tbody tr {
+  height: 38px;
+}
+
+.section table tbody tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+.section table tbody tr:hover {
+  background: #e6f0ff;
+}
+
+.section table th,
+.section table td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+
+.section table tbody tr td img {
+  height: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.section table tbody tr td img:hover {
+  transform: scale(1.2);
+}
+
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.overlay .popup {
+  width: 600px;
+  height: 400px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  overflow: hidden;
+
+  display: grid;
+  grid-template-rows: 40px auto 20px;
+}
+
+
+.overlay .popup .popupHeader {
+  background: dodgerblue;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 10px;
+}
+
+
+.overlay .popup .popupHeader button {
+  border: none;
+  background: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.overlay .popup .popupSection {
+  padding: 15px;
+}
+
+
+.overlay .popup .popupFooter {
+  background: dodgerblue;
+}
+
+
+.overlay .popup p {
+  display: grid;
+  grid-template-columns: 150px auto;
+  gap: 10px;
+  margin: 8px 0;
+}
